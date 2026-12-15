@@ -1,0 +1,54 @@
+{
+  "entries": [
+    {
+      "topic": "variables",
+      "keywords": ["variable", "assign a value", "store data"],
+      "answer": "A variable is a name used to refer to a value. Example: `age = 18` assigns the integer value 18 to the variable `age`. Python creates the variable when you assign a value to it."
+    },
+    {
+      "topic": "data types",
+      "keywords": ["int", "integer", "float", "string", "str", "boolean", "bool", "type"],
+      "answer": "Common beginner Python data types include `int` (whole numbers), `float` (decimal numbers), `str` (text), and `bool` (`True` or `False`). You can inspect a value's type with `type(value)`."
+    },
+    {
+      "topic": "if else",
+      "keywords": ["conditional", "condition", "if statement", "else statement"],
+      "answer": "An `if` statement runs a block when its condition is true. An optional `else` block runs when the condition is false. Example:\\n```python\\nmark = 75\\nif mark >= 50:\\n    print('Pass')\\nelse:\\n    print('Try again')\\n```"
+    },
+    {
+      "topic": "for loop",
+      "keywords": ["iteration", "iterate", "repeat", "loop"],
+      "answer": "A `for` loop repeats a block for each item in an iterable. Example:\\n```python\\nfor name in ['Asha', 'Ravi']:\\n    print(name)\\n```"
+    },
+    {
+      "topic": "functions",
+      "keywords": ["def", "function", "parameter", "return", "argument"],
+      "answer": "A function is a reusable block of code defined with `def`. It can accept parameters and optionally return a value. Example:\\n```python\\ndef add(a, b):\\n    return a + b\\n```"
+    },
+    {
+      "topic": "lists",
+      "keywords": ["list", "append", "index", "mutable collection"],
+      "answer": "A list is an ordered, mutable collection. It is written with square brackets, for example `marks = [80, 90, 75]`. Use `marks.append(95)` to add an item to the end."
+    },
+    {
+      "topic": "dictionaries",
+      "keywords": ["dict", "key value", "key-value", "mapping"],
+      "answer": "A dictionary stores key-value pairs. Example: `student = {'name': 'Asha', 'year': 2}`. Access a value by its key with `student['name']`."
+    },
+    {
+      "topic": "exceptions",
+      "keywords": ["try except", "error handling", "exception"],
+      "answer": "Exceptions are runtime errors that can be handled with `try` and `except`. Put code that may fail in `try`, then handle a matching error in `except` so the program can respond gracefully."
+    },
+    {
+      "topic": "classes and objects",
+      "keywords": ["class", "object", "oop", "instance", "constructor", "__init__"],
+      "answer": "A class is a blueprint for creating objects. An object is an instance of a class. In Python, `__init__` is commonly used to initialise an object's attributes when it is created."
+    },
+    {
+      "topic": "modules",
+      "keywords": ["import", "module", "library"],
+      "answer": "A module is a Python file containing reusable code. Use `import module_name` to make its contents available. For example, `import math` lets you use functions such as `math.sqrt(25)`."
+    }
+  ]
+}
